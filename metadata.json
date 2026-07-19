@@ -1,0 +1,11 @@
+{
+  "name": "Empire OS",
+  "description": "Futuristic AI Operating System, Supercomputer Core, and Autonomous Future App Builder - Powered by Master Quantix Brain V3.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

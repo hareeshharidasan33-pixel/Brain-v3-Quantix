@@ -1,0 +1,28 @@
+{
+  "system_status": "active",
+  "version": "1.0.0",
+  "last_sync": "2026-07-10",
+  "data": {},
+  "users": [
+    {
+      "username": "admin",
+      "passwordHash": "admin123",
+      "role": "Admin"
+    },
+    {
+      "username": "staff",
+      "passwordHash": "staff123",
+      "role": "Staff"
+    }
+  ],
+  "sheets": [],
+  "logs": [
+    {
+      "id": "log_init",
+      "username": "system",
+      "action": "Database Created",
+      "details": "Cloud inventory sync database initialized with default admin and staff roles",
+      "timestamp": "7/10/2026, 5:10:27 AM"
+    }
+  ]
+}

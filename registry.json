@@ -1,0 +1,5 @@
+{
+  "system": "Master Quantix",
+  "modules": ["engine", "core", "power", "interface"],
+  "status": "active"
+}

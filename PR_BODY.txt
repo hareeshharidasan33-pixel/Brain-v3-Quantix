@@ -1,0 +1,17 @@
+Adds EmpireOS Quantix AI Core features:
+- Neon Chamber visualizer
+- Autonomous SelfCoder sandbox
+- SuperCore orchestrator with heartbeat monitoring and task checkpointing
+
+Run commands:
+npm install
+npm run build
+npm start
+tsc --noEmit
+
+Power policy: orchestrator/config/powerPolicy.json (balanced mode, whitelist/blacklist, job limits)
+
+Notes: Verify VAT/GST rates with a certified accountant before using in production.
+
+Credits: Core features developed by Team Quantix; voice persona 'Janko' created in-house.
+License: MIT (see LICENSE for details)
